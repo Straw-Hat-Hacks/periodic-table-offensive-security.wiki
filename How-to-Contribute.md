@@ -22,20 +22,9 @@ The easiest way to contribute is to edit the [`periodic-table-tools.md`](https:/
 
 🔢 Each entry should follow this format:
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Abbr | Tool Name | Official Link
--- | -- | --
-NM | Nmap | https://nmap.org
-
-</body></html><!--EndFragment-->
-</body>
-</html>
 | Abbr | Tool Name | Official Link                        |
 | ---- | --------- | ------------------------------------ |
 | NM   | Nmap      | [https://nmap.org/](https://nmap.org) |
-
 
 Please:
 - Keep abbreviations to 2–3 characters
